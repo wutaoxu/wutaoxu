@@ -10,7 +10,7 @@ PhD in theoretical physics with hands-on experience in network/DPU testing, incl
 
 - **NIC and network testing**: IP/TCP fragmentation, checksum offload, TSO, RSS, tunnel encapsulation, Padding, RDMA IB_Header, and PCIe.
 - **Test automation**: Python-based test tooling, automated test execution, and CI-based test workflows.
-- **Remote testing and evidence collection**: SSH-based command execution, batch jobs, health checks, and structured test artifacts.
+- **Remote lab workflows**: SSH-based command execution, multi-session probing, background long-running tasks, and structured logs.
 - **Packet tooling**: Scapy-based packet construction for protocol-level validation.
 
 ## Featured Projects
@@ -19,9 +19,9 @@ PhD in theoretical physics with hands-on experience in network/DPU testing, incl
 
 A Scapy-based GUI for constructing test packets, customizing protocol fields, generating Scapy commands, and copying hexadecimal data. Built to speed up packet-level test preparation and network validation.
 
-### [rprobe](https://github.com/wutaoxu/rprobe) — Lightweight SSH probe and remote automation tool
+### [rprobe](https://github.com/wutaoxu/rprobe) — Python SSH probe toolkit
 
-A Python tool for executing commands and collecting test evidence across Linux network test environments. It supports batch execution, connection pooling, health checks, structured JSON logging, and a local JupyterLab workflow for managing multiple environments.
+A Python SSH probe for remote device probing, originally built to replace multi-window Xshell workflows with scripted sessions in Jupyter. It supports multi-session shells, connection reuse, background long-running tasks, and structured JSON logging.
 
 ## Technical Stack
 
