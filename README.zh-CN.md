@@ -10,7 +10,7 @@
 
 - **网络与 NIC 测试**：IP/TCP 分片、Checksum 卸载、TSO、RSS、隧道封装、Padding、RDMA IB_Header、PCIe。
 - **测试自动化**：Python 测试工具、自动化用例执行、基于 CI 的测试流程。
-- **远程测试与测试证据收集**：基于 SSH 的命令执行、批量任务、健康检查与结构化测试产物。
+- **远程实验工作流**：SSH 命令执行、多会话探查、后台长任务与结构化日志。
 - **报文工具**：基于 Scapy 的报文构造与协议级验证。
 
 ## 代表项目
@@ -19,9 +19,9 @@
 
 基于 Scapy 的 GUI 工具，支持协议选择、字段自定义、Scapy 命令输出与十六进制数据复制，用于提升报文级测试准备效率。
 
-### [rprobe](https://github.com/wutaoxu/rprobe) — 轻量级 SSH 探针与远程自动化工具
+### [rprobe](https://github.com/wutaoxu/rprobe) — Python SSH 探针工具
 
-面向 Linux 网络测试环境的 Python 工具，支持批量命令执行、连接池、健康检查、结构化 JSON 日志，以及通过本地 JupyterLab 管理多个测试环境。
+面向远程设备探查的 Python SSH 探针工具，最初用于在 Jupyter 中替代 Xshell 多窗口操作。支持多会话、连接复用、后台长任务和结构化 JSON 日志。
 
 ## 技术栈
 
